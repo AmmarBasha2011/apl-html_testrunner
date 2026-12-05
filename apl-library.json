@@ -1,0 +1,20 @@
+{
+  "name": "html_testrunner",
+  "package": "html-testRunner",
+  "version": "1.0.0",
+  "title": "مكتبة html_testrunner — مكتبة HtmlTestRunner للغة APL للغة APL",
+  "description": "مكتبة HtmlTestRunner للغة APL. كلمات عربية للغة APL تلف حزمة HtmlTestRunner.",
+  "entry": "html_testrunner_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "html-testRunner"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "html_testrunner"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-html_testrunner"
+}
