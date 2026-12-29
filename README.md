@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة html_testrunner للغة APL
 
 مكتبة HtmlTestRunner للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `HtmlTestRunner`.
